@@ -8,6 +8,17 @@ and Material UI. **It is not maintained.** Dependencies are pinned to what was
 current in 2022 and have not been updated since. You are free to use it however
 you like (see [License](#license)).
 
+## Why "Nature in the City"?
+
+I made the quiz to practice identifying birds by ear before volunteering for
+the bird surveys run by [Nature in the City](https://www.fcgov.com/natureinthecity/),
+a program of the City of Fort Collins Natural Areas Department. Its Community
+Science Biodiversity Project trains volunteers to count the birds and
+butterflies they see and hear at assigned sites around the city, several times
+each between mid-May and mid-August. The counts help the city track how well
+its network of parks and open spaces works as habitat for wildlife. The birds
+in the quiz are ones a volunteer is likely to meet on those surveys.
+
 ## How the quiz works
 
 1. Press **Start**. The score resets and the app picks a bird at random.
